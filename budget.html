@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0a0a0f">
+<title>Rich Girl Budget 2026</title>
+<link rel="manifest" href="data:application/json;base64,eyJuYW1lIjoiUmljaCBHaXJsIEJ1ZGdldCIsInNob3J0X25hbWUiOiJCdWRnZXQiLCJzdGFydF91cmwiOiIuIiwiZGlzcGxheSI6InN0YW5kYWxvbmUiLCJiYWNrZ3JvdW5kX2NvbG9yIjoiIzBhMGEwZiIsInRoZW1lX2NvbG9yIjoiI2U5MWU2MyJ9">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#0a0a0f;--card:rgba(255,255,255,.04);--border:rgba(255,255,255,.08);
+  --pink:#e91e63;--pink2:#f06292;--green:#2ecc71;--red:#e74c3c;--orange:#f39c12;
+  --purple:#8e44ad;--blue:#3498db;--teal:#1abc9c;--txt:#e8e8f0;--dim:#888;--dim2:#555;
+  --ff:'Heebo',sans-serif;--rad:14px;
+}
+body{background:linear-gradient(160deg,#0a0a0f,#1a0a1f 30%,#0f0a1a 60%,#0a0f0a);color:var(--txt);font-family:var(--ff);min-height:100vh;-webkit-tap-highlight-color:transparent}
+::-webkit-scrollbar{width:4px;height:4px}::-webkit-scrollbar-thumb{background:rgba(233,30,99,.3);border-radius:2px}
+
+.header{background:linear-gradient(135deg,rgba(233,30,99,.12),rgba(156,39,176,.08));border-bottom:1px solid rgba(233,30,99,.15);padding:14px 16px;position:sticky;top:0;z-index:100;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.header h1{font-size:18px;font-weight:900;background:linear-gradient(135deg,var(--pink),var(--pink2));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.tabs{display:flex;gap:5px;overflow-x:auto;padding:10px 0 2px;-ms-overflow-style:none;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{padding:8px 14px;border-radius:10px;border:none;cursor:pointer;font-family:var(--ff);font-size:11px;font-weight:500;background:rgba(255,255,255,.06);color:#aaa;white-space:nowrap;transition:all .25s}
+.tab.on{background:linear-gradient(135deg,var(--pink),var(--pink2));color:#fff;font-weight:700;box-shadow:0 4px 16px rgba(233,30,99,.3)}
+
+.main{padding:16px;max-width:900px;margin:0 auto}
+.page{display:none;flex-direction:column;gap:14px}.page.on{display:flex}
+
+.card{background:var(--card);border-radius:var(--rad);padding:16px;border:1px solid var(--border)}
+.grid{display:grid;gap:10px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
+
+.pbar{height:7px;border-radius:4px;background:rgba(255,255,255,.08);overflow:hidden}
+.pbar>div{height:100%;border-radius:4px;transition:width .5s ease}
+
+.inp{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:10px;padding:10px 12px;color:#fff;font-family:var(--ff);font-size:13px;outline:none;width:100%;direction:rtl}
+.inp-s{padding:6px 10px;font-size:12px;border-radius:8px}
+.btn{padding:10px 18px;border-radius:10px;border:none;cursor:pointer;font-family:var(--ff);font-size:13px;font-weight:700;background:linear-gradient(135deg,var(--pink),var(--pink2));color:#fff}
+.btn-s{padding:5px 12px;border-radius:8px;border:none;cursor:pointer;font-family:var(--ff);font-size:11px;font-weight:600;background:rgba(255,255,255,.08);color:#ccc}
+.btn-g{background:linear-gradient(135deg,var(--green),#27ae60)}
+.btn-r{background:rgba(231,76,60,.12);color:var(--red)}
+
+.badge{padding:2px 8px;border-radius:6px;font-size:10px;font-weight:600;display:inline-block}
+.row{display:flex;align-items:center;gap:8px}
+.between{justify-content:space-between}
+.wrap{flex-wrap:wrap}
+.col{display:flex;flex-direction:column}
+.fs11{font-size:11px}.fs10{font-size:10px}.fs12{font-size:12px}.fs13{font-size:13px}
+.dim{color:var(--dim)}.dim2{color:var(--dim2)}
+.fw7{font-weight:700}.fw9{font-weight:900}
+.mt4{margin-top:4px}.mt8{margin-top:8px}.mt12{margin-top:12px}.mb8{margin-bottom:8px}.mb12{margin-bottom:12px}
+.pointer{cursor:pointer}.tac{text-align:center}
+.dashed{border-bottom:2px dashed rgba(255,255,255,.1);padding-bottom:1px}
+
+.subrow{background:rgba(255,255,255,.03);border-radius:10px;padding:7px 11px;display:flex;align-items:center;gap:8px}
+.subrow:active{background:rgba(255,255,255,.06)}
+
+.modal-bg{position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:200;display:flex;align-items:center;justify-content:center;padding:16px;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+.modal{background:linear-gradient(160deg,#1a1a2e,#16213e);border-radius:20px;padding:20px;max-width:500px;width:100%;max-height:80vh;overflow:auto;border:1px solid rgba(255,255,255,.1);box-shadow:0 24px 80px rgba(0,0,0,.5)}
+
+.color-dot{width:22px;height:22px;border-radius:5px;cursor:pointer;border:3px solid transparent;transition:all .15s;display:inline-block}
+.color-dot.on{border-color:#fff}
+.icon-pick{font-size:18px;cursor:pointer;padding:2px;opacity:.35;transition:opacity .15s}.icon-pick.on{opacity:1}
+
+.picker-popup{position:absolute;top:110%;right:0;background:#1a1a2e;border:1px solid rgba(255,255,255,.15);border-radius:12px;padding:8px;display:flex;gap:3px;flex-wrap:wrap;width:190px;z-index:50;box-shadow:0 8px 32px rgba(0,0,0,.5)}
+
+table{width:100%;border-collapse:collapse;font-size:12px}
+th{padding:8px 6px;text-align:right;color:var(--dim);font-weight:500;font-size:10px;border-bottom:1px solid rgba(255,255,255,.1)}
+td{padding:8px 6px;border-bottom:1px solid rgba(255,255,255,.04)}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.page.on{animation:fadeUp .3s ease}
+
+@media(max-width:500px){
+  .header h1{font-size:16px}
+  .card{padding:12px}
+  .main{padding:12px}
+}
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="row between">
+    <div><h1>Rich Girl Budget 💰</h1><p style="font-size:10px;color:#555;margin-top:1px">2026</p></div>
+  </div>
+  <div class="tabs" id="tabs"></div>
+</div>
+<div class="main" id="app"></div>
+
+<script>
+// ====== DATA ======
+const MO=["ינואר","פברואר","מרץ","אפריל","מאי","יוני","יולי","אוגוסט","ספטמבר","אוקטובר","נובמבר","דצמבר"];
+const COLORS=["#2ecc71","#e74c3c","#f39c12","#8e44ad","#3498db","#1abc9c","#e67e22","#c0392b","#2980b9","#16a085","#d35400","#f1c40f","#9b59b6","#1e90ff","#ff6b81","#7f8c8d"];
+const ICONS=["💵","🏠","🛍️","🤲","🏦","📈","🚗","🍔","💪","✨","🎮","🎵","✈️","📚","🎁","💳","🏥","👶","🐶","🔧","💰","🎨","🍕","☕","🛒"];
+
+let state={
+  tab:"dashboard",mo:0,nxId:100,
+  cats:[
+    {id:"income",name:"הכנסות",color:"#2ecc71",icon:"💵",type:"income",subs:[{id:"s1",name:"Work 1",bud:8200}]},
+    {id:"needs",name:"צרכים",color:"#e74c3c",icon:"🏠",type:"expense",subs:[{id:"s2",name:"דלק",bud:800},{id:"s3",name:"כושר",bud:700},{id:"s4",name:"מזון",bud:1200},{id:"s5",name:"ציפורנים",bud:100},{id:"s6",name:"רנדומלי",bud:200}]},
+    {id:"wants",name:"רצונות",color:"#f39c12",icon:"🛍️",type:"expense",subs:[{id:"s7",name:"דברים שבא לי לקנות",bud:800},{id:"s8",name:"מזון",bud:400},{id:"s9",name:"בילויים",bud:180}]},
+    {id:"maaser",name:"מעשר",color:"#8e44ad",icon:"🤲",type:"expense",subs:[{id:"s10",name:"מעשר",bud:820}]},
+    {id:"savings",name:"חיסכון",color:"#3498db",icon:"🏦",type:"saving",subs:[{id:"s11",name:"חופשות",bud:0}]},
+    {id:"invest",name:"השקעות",color:"#1abc9c",icon:"📈",type:"saving",subs:[{id:"s12",name:"מדדים",bud:2000},{id:"s13",name:"מניות",bud:1000}]},
+  ],
+  txs:[
+    {id:1,d:"2026-01-01",c:"income",s:"s1",a:8200,n:"משכורת"},{id:2,d:"2026-01-01",c:"maaser",s:"s10",a:820,n:""},
+    {id:3,d:"2026-01-02",c:"needs",s:"s6",a:299.7,n:"עדשות"},{id:4,d:"2026-01-03",c:"wants",s:"s7",a:66,n:"לוטו"},
+    {id:5,d:"2026-01-04",c:"needs",s:"s2",a:195.33,n:""},{id:6,d:"2026-01-04",c:"wants",s:"s7",a:207.93,n:"אליאקספרס"},
+    {id:7,d:"2026-01-04",c:"needs",s:"s4",a:13,n:"מים"},{id:8,d:"2026-01-09",c:"needs",s:"s4",a:118.75,n:"סופר"},
+    {id:9,d:"2026-01-10",c:"needs",s:"s3",a:350,n:"אוצו"},{id:10,d:"2026-01-06",c:"wants",s:"s7",a:207.93,n:"אליאקספרס"},
+    {id:11,d:"2026-01-06",c:"wants",s:"s7",a:40,n:"ישיבה"},{id:12,d:"2026-01-07",c:"wants",s:"s7",a:24.9,n:"דונקי"},
+    {id:13,d:"2026-01-08",c:"wants",s:"s7",a:64,n:"אוכל שישי"},{id:14,d:"2026-01-09",c:"needs",s:"s4",a:71.8,n:"שוקולד"},
+    {id:15,d:"2026-01-09",c:"needs",s:"s4",a:10.9,n:"חלב"},{id:16,d:"2026-01-10",c:"needs",s:"s3",a:390,n:"אוצו"},
+    {id:17,d:"2026-01-11",c:"needs",s:"s2",a:609.78,n:""},{id:18,d:"2026-01-12",c:"wants",s:"s7",a:318.28,n:""},
+    {id:19,d:"2026-01-15",c:"needs",s:"s4",a:841.87,n:"סופר חודשי"},
+    {id:20,d:"2026-02-01",c:"income",s:"s1",a:8324,n:"משכורת"},{id:21,d:"2026-02-01",c:"wants",s:"s7",a:241,n:"ללין"},
+    {id:22,d:"2026-02-01",c:"wants",s:"s7",a:251.32,n:"אליאקספרס"},{id:23,d:"2026-02-01",c:"wants",s:"s7",a:76,n:"אליאקספרס"},
+    {id:24,d:"2026-02-01",c:"wants",s:"s7",a:274.5,n:"פוד אפיל"},{id:25,d:"2026-02-01",c:"needs",s:"s3",a:400,n:"אוצו"},
+    {id:26,d:"2026-02-02",c:"needs",s:"s3",a:23.9,n:""},{id:27,d:"2026-02-02",c:"needs",s:"s4",a:14.9,n:"חלב"},
+    {id:28,d:"2026-02-02",c:"wants",s:"s8",a:66,n:"שישי"},{id:29,d:"2026-02-02",c:"wants",s:"s7",a:107.74,n:"נעליים"},
+    {id:30,d:"2026-02-02",c:"needs",s:"s4",a:101.3,n:"שקם"},{id:31,d:"2026-02-02",c:"wants",s:"s7",a:300,n:"ברשקה"},
+    {id:32,d:"2026-02-02",c:"wants",s:"s7",a:47.58,n:"הודיס"},{id:33,d:"2026-02-02",c:"needs",s:"s4",a:38.7,n:"סופר"},
+    {id:34,d:"2026-02-03",c:"needs",s:"s4",a:26.54,n:"ירקות"},{id:35,d:"2026-02-03",c:"needs",s:"s4",a:43.44,n:"סופר"},
+    {id:36,d:"2026-02-04",c:"needs",s:"s2",a:143.34,n:""},{id:37,d:"2026-02-05",c:"needs",s:"s4",a:255.9,n:"סופר"},
+    {id:38,d:"2026-02-05",c:"wants",s:"s7",a:245.1,n:""},{id:39,d:"2026-02-04",c:"needs",s:"s6",a:63.51,n:"קלוד"},
+    {id:40,d:"2026-02-06",c:"needs",s:"s3",a:275,n:""},
+  ],
+  goals:[
+    {id:"g1",name:"השקעה במדדים",c:"invest",s:"s12",target:15000},
+    {id:"g2",name:"השקעה במניות",c:"invest",s:"s13",target:10000},
+    {id:"g3",name:"חיסכון לחופשות",c:"savings",s:"s11",target:5000},
+  ],
+};
+
+// ====== HELPERS ======
+const fm=n=>"₪"+n.toLocaleString("he-IL",{maximumFractionDigits:0});
+const pc=(a,b)=>b?Math.min(Math.round(a/b*100),999):0;
+const uid=()=>"u"+Date.now().toString(36)+Math.random().toString(36).slice(2,5);
+const gc=id=>state.cats.find(c=>c.id===id);
+const gsub=id=>{for(let c of state.cats)for(let s of c.subs)if(s.id===id)return{...s,cId:c.id};return null;};
+const catBud=c=>c.subs.reduce((a,s)=>a+s.bud,0);
+const byType=t=>state.cats.filter(c=>c.type===t);
+const sumCats=(tots,types)=>types.reduce((a,t)=>a+byType(t).reduce((s,c)=>s+(tots[c.id]||0),0),0);
+
+function calcTots(list){const t={};state.cats.forEach(c=>t[c.id]=0);list.forEach(x=>t[x.c]=(t[x.c]||0)+x.a);return t;}
+function calcSubTots(list){const t={};list.forEach(x=>t[x.s]=(t[x.s]||0)+x.a);return t;}
+function mTxs(){return state.txs.filter(t=>new Date(t.d).getMonth()===state.mo);}
+
+function save(){try{localStorage.setItem("rgb26",JSON.stringify(state));}catch(e){}}
+function load(){try{const d=localStorage.getItem("rgb26");if(d){const p=JSON.parse(d);Object.assign(state,p);}}catch(e){}}
+
+// ====== SVG DONUT ======
+function donut(slices,sz=110){
+  const tot=slices.reduce((a,x)=>a+x.v,0);
+  if(!tot)return`<svg width="${sz}" height="${sz}"><circle cx="${sz/2}" cy="${sz/2}" r="${sz/2-10}" fill="none" stroke="rgba(255,255,255,.1)" stroke-width="12"/></svg>`;
+  let cum=0;const r=sz/2-10,ci=2*Math.PI*r;
+  let svg=`<svg width="${sz}" height="${sz}" style="transform:rotate(-90deg)">`;
+  slices.filter(x=>x.v>0).forEach(x=>{
+    const d=(x.v/tot)*ci,o=(cum/tot)*ci;cum+=x.v;
+    svg+=`<circle cx="${sz/2}" cy="${sz/2}" r="${r}" fill="none" stroke="${x.co}" stroke-width="12" stroke-dasharray="${d} ${ci-d}" stroke-dashoffset="${-o}" stroke-linecap="round"/>`;
+  });
+  return svg+"</svg>";
+}
+function pbar(v,mx,co){const p=mx?Math.min(v/mx,1):0;return`<div class="pbar"><div style="width:${p*100}%;background:${co||'var(--pink)'}"></div></div>`;}
+
+// ====== RENDER ======
+const TABS=[["dashboard","📊 דשבורד"],["monthly","📅 חודשי"],["transactions","💳 תנועות"],["categories","⚙️ קטגוריות"],["goals","🎯 יעדים"],["connect","🏦 חיבור"]];
+
+function renderTabs(){
+  document.getElementById("tabs").innerHTML=TABS.map(([k,l])=>`<button class="tab ${state.tab===k?"on":""}" onclick="go('${k}')">${l}</button>`).join("");
+}
+
+function go(t){state.tab=t;render();}
+
+function render(){
+  renderTabs();
+  const app=document.getElementById("app");
+  app.innerHTML=`
+    <div class="page ${state.tab==="dashboard"?"on":""}">${renderDashboard()}</div>
+    <div class="page ${state.tab==="monthly"?"on":""}">${renderMonthly()}</div>
+    <div class="page ${state.tab==="transactions"?"on":""}">${renderTransactions()}</div>
+    <div class="page ${state.tab==="categories"?"on":""}">${renderCategories()}</div>
+    <div class="page ${state.tab==="goals"?"on":""}">${renderGoals()}</div>
+    <div class="page ${state.tab==="connect"?"on":""}">${renderConnect()}</div>
+    <div style="text-align:center;padding:20px 0 8px;font-size:10px;color:#333">Rich Girl Budget 2026 💕</div>
+  `;
+  save();
+}
+
+// ====== DASHBOARD ======
+function renderDashboard(){
+  const yTot=calcTots(state.txs);
+  const yInc=sumCats(yTot,["income"]),yExp=sumCats(yTot,["expense"]),ySav=sumCats(yTot,["saving"]);
+  const yLeft=yInc-yExp-ySav;
+
+  const cards=state.cats.map(c=>`<div class="card tac" style="border-top:3px solid ${c.color}">
+    <div style="font-size:20px">${c.icon}</div>
+    <div class="fs11 dim mt4">${c.name}</div>
+    <div class="fw7" style="font-size:16px;color:${c.color};margin-top:2px">${fm(yTot[c.id]||0)}</div>
+  </div>`).join("");
+
+  // Bar chart
+  const mBrk=MO.map((_,i)=>{const t={};state.cats.forEach(c=>t[c.id]=0);state.txs.filter(x=>new Date(x.d).getMonth()===i).forEach(x=>t[x.c]+=x.a);return t;});
+  const mx=Math.max(...mBrk.map(m=>{const inc=sumCats(m,["income"]);const exp=sumCats(m,["expense","saving"]);return Math.max(inc,exp);}),1);
+  const bars=mBrk.map((m,i)=>{
+    const inc=sumCats(m,["income"]),exp=sumCats(m,["expense","saving"]);
+    return`<div style="display:flex;flex-direction:column;align-items:center;flex:1;min-width:36px">
+      <div style="display:flex;gap:2px;align-items:flex-end;height:120px">
+        <div style="width:10px;border-radius:3px 3px 0 0;background:var(--green);height:${Math.max(2,inc/mx*110)}px"></div>
+        <div style="width:10px;border-radius:3px 3px 0 0;background:var(--red);height:${Math.max(2,exp/mx*110)}px"></div>
+      </div>
+      <div class="fs10 dim2" style="margin-top:3px">${MO[i].slice(0,3)}</div>
+    </div>`;
+  }).join("");
+
+  // Donut
+  const dSlices=[...byType("expense"),...byType("saving")].map(c=>({v:yTot[c.id]||0,co:c.color}));
+  const legend=[...byType("expense"),...byType("saving")].map(c=>`<div class="row" style="gap:6px"><div style="width:8px;height:8px;border-radius:2px;background:${c.color}"></div><span class="fs11 dim">${c.name}</span><span class="fs11 fw7">${fm(yTot[c.id]||0)}</span></div>`).join("");
+
+  // Goals
+  const gp=state.goals.map(g=>{const sv=state.txs.filter(t=>t.c===g.c&&t.s===g.s).reduce((a,t)=>a+t.a,0);const cat=gc(g.c);
+    return`<div class="mb8"><div class="row between fs11 mb8" style="margin-bottom:3px"><span class="fw7">${g.name}</span><span class="dim">${pc(sv,g.target)}%</span></div>${pbar(sv,g.target,cat?.color)}</div>`;
+  }).join("");
+
+  return`
+    <div class="grid g2">${cards}</div>
+    <div class="card"><h3 class="fs13 fw7 mb12">תזרים חודשי</h3><div style="display:flex;gap:3px;align-items:flex-end;overflow-x:auto;padding-bottom:8px">${bars}</div></div>
+    <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
+      <div class="card"><h3 class="fs13 fw7 mb12">חלוקת הוצאות</h3><div class="row" style="gap:14px">${donut(dSlices)}<div class="col" style="gap:4px">${legend}</div></div></div>
+      <div class="card"><h3 class="fs13 fw7 mb12">יעדים</h3>${gp}</div>
+    </div>
+    <div class="card" style="background:linear-gradient(135deg,rgba(233,30,99,.06),rgba(156,39,176,.04))">
+      <div class="row between"><div><div class="fs11 dim">נותר השנה</div><div class="fw9" style="font-size:24px;color:${yLeft>=0?"var(--green)":"var(--red)"}">${fm(yLeft)}</div></div><div style="font-size:32px">${yLeft>=0?"😍":"😰"}</div></div>
+    </div>`;
+}
+
+// ====== MONTHLY ======
+function renderMonthly(){
+  const mt=mTxs(),mTot=calcTots(mt),mSub=calcSubTots(mt);
+  const mInc=sumCats(mTot,["income"]),mExp=sumCats(mTot,["expense"]),mSav=sumCats(mTot,["saving"]);
+  const left=mInc-mExp-mSav;
+
+  const moBtns=MO.map((m,i)=>`<button class="tab ${state.mo===i?"on":""}" onclick="setMo(${i})">${m}</button>`).join("");
+  const catCards=state.cats.map(c=>{const v=mTot[c.id]||0;const b=catBud(c);return`<div class="card" style="border-right:3px solid ${c.color}">
+    <div class="fs11 dim">${c.icon} ${c.name}</div>
+    <div class="fw7" style="font-size:15px;color:${c.color};margin-top:2px">${fm(v)}</div>
+    <div class="fs10 dim2">תקציב: ${fm(b)}</div>
+    <div class="mt4">${pbar(v,b,c.color)}</div>
+  </div>`;}).join("");
+
+  const detail=state.cats.filter(c=>c.type!=="income").map(cat=>{
+    const subs=cat.subs.map(sub=>{const act=mSub[sub.id]||0;return`<div style="background:rgba(255,255,255,.03);border-radius:10px;padding:8px 10px">
+      <div class="row between fs11"><span>${sub.name}</span><span class="fw7" style="color:${act>sub.bud&&sub.bud>0?"var(--red)":"#ccc"}">${fm(act)}</span></div>
+      <div class="fs10 dim2">תקציב: ${fm(sub.bud)}</div>
+      <div class="mt4">${pbar(act,sub.bud,cat.color)}</div>
+    </div>`;}).join("");
+    return`<div class="mb12"><div class="fs12 fw7 mb8" style="color:${cat.color}">${cat.icon} ${cat.name}</div><div class="grid g3">${subs}</div></div>`;
+  }).join("");
+
+  return`
+    <div class="tabs" style="padding:0">${moBtns}</div>
+    <div class="grid g2">${catCards}</div>
+    <div class="card">
+      <div class="row between mb12"><h3 class="fs13 fw7">פירוט</h3><span class="fs13 fw7" style="color:${left>=0?"var(--green)":"var(--red)"}">נותר: ${fm(left)}</span></div>
+      ${detail}
+    </div>`;
+}
+
+function setMo(i){state.mo=i;render();}
+
+// ====== TRANSACTIONS ======
+function renderTransactions(){
+  const mt=mTxs().sort((a,b)=>new Date(b.d)-new Date(a.d));
+  const opts=state.cats.map(c=>`<option value="${c.id}">${c.icon} ${c.name}</option>`).join("");
+  const moOpts=MO.map((m,i)=>`<option value="${i}" ${state.mo===i?"selected":""}>${m}</option>`).join("");
+  const rows=mt.map(tx=>{const cat=gc(tx.c);const sub=gsub(tx.s);return`<tr>
+    <td class="fs11 dim">${tx.d.slice(5)}</td>
+    <td><span class="badge" style="background:${(cat?.color||"#888")}22;color:${cat?.color||"#888"}">${cat?.icon} ${cat?.name}</span></td>
+    <td class="fs11">${sub?.name||""}</td>
+    <td class="fw7" style="color:${cat?.type==="income"?"var(--green)":"#f8f8f8"}">${fm(tx.a)}</td>
+    <td class="fs11 dim">${tx.n}</td>
+    <td><button onclick="rmTx(${tx.id})" style="background:none;border:none;cursor:pointer;color:var(--red);font-size:13px">✕</button></td>
+  </tr>`;}).join("")||`<tr><td colspan="6" class="tac dim" style="padding:20px">אין תנועות</td></tr>`;
+
+  return`
+    <div class="row between wrap" style="gap:8px">
+      <h2 class="fw7" style="font-size:17px">תנועות</h2>
+      <div class="row" style="gap:8px">
+        <select class="inp inp-s" style="width:100px" onchange="setMo(+this.value)">${moOpts}</select>
+        <button class="btn" onclick="toggleAddTx()">+ הוסף</button>
+      </div>
+    </div>
+    <div id="addTxForm" style="display:none">
+      <div class="card" style="border-top:3px solid var(--pink)">
+        <div class="grid g2" style="gap:8px">
+          <input type="date" id="txDate" value="2026-02-01" class="inp">
+          <select id="txCat" class="inp" onchange="updateSubOpts()"><option value="">קטגוריה</option>${opts}</select>
+          <select id="txSub" class="inp"><option value="">תת-קטגוריה</option></select>
+          <input type="number" id="txAmt" placeholder="סכום" class="inp">
+          <input id="txNote" placeholder="הערה" class="inp">
+          <button class="btn btn-g" onclick="addTx()">שמור ✓</button>
+        </div>
+      </div>
+    </div>
+    <div class="card"><div style="overflow-x:auto"><table><thead><tr><th>תאריך</th><th>קטגוריה</th><th>תת-קטגוריה</th><th>סכום</th><th>הערה</th><th></th></tr></thead><tbody>${rows}</tbody></table></div></div>`;
+}
+
+function toggleAddTx(){const f=document.getElementById("addTxForm");f.style.display=f.style.display==="none"?"block":"none";}
+function updateSubOpts(){const cId=document.getElementById("txCat").value;const cat=gc(cId);const sel=document.getElementById("txSub");sel.innerHTML=`<option value="">תת-קטגוריה</option>`+(cat?cat.subs.map(s=>`<option value="${s.id}">${s.name}</option>`).join(""):"");}
+function addTx(){
+  const d=document.getElementById("txDate").value,c=document.getElementById("txCat").value,s=document.getElementById("txSub").value,a=parseFloat(document.getElementById("txAmt").value),n=document.getElementById("txNote").value;
+  if(!a||!c||!s)return;
+  state.txs.push({id:state.nxId++,d,c,s,a,n});render();
+}
+function rmTx(id){state.txs=state.txs.filter(t=>t.id!==id);render();}
+
+// ====== CATEGORIES ======
+function renderCategories(){
+  const catCards=state.cats.map(cat=>{
+    const subs=cat.subs.map(sub=>`<div class="subrow">
+      <span class="fs13 fw7 pointer dashed" style="flex:1" onclick="editSubName('${cat.id}','${sub.id}')" id="sn_${sub.id}">${sub.name}</span>
+      <span class="fs10 dim2">₪</span>
+      <input type="number" value="${sub.bud}" class="inp inp-s" style="width:70px;text-align:center" onchange="chgSubBud('${cat.id}','${sub.id}',this.value)">
+      <button onclick="rmSub('${cat.id}','${sub.id}')" style="background:none;border:none;cursor:pointer;color:var(--red);font-size:12px;opacity:.5">✕</button>
+    </div>`).join("");
+
+    return`<div class="card" style="border-right:4px solid ${cat.color}">
+      <div class="row between wrap mb12" style="gap:8px">
+        <div class="row" style="gap:8px">
+          <span style="font-size:24px;cursor:pointer" onclick="cycleIcon('${cat.id}')">${cat.icon}</span>
+          <h3 class="fw7 pointer dashed" style="font-size:16px;color:${cat.color}" onclick="editCatName('${cat.id}')" id="cn_${cat.id}">${cat.name}</h3>
+          <select class="inp inp-s" style="width:80px;padding:3px 6px;font-size:10px" onchange="chgCatType('${cat.id}',this.value)">
+            <option value="income" ${cat.type==="income"?"selected":""}>הכנסה</option>
+            <option value="expense" ${cat.type==="expense"?"selected":""}>הוצאה</option>
+            <option value="saving" ${cat.type==="saving"?"selected":""}>חיסכון</option>
+          </select>
+        </div>
+        <div class="row" style="gap:6px">
+          <button class="btn-s" onclick="cycleColor('${cat.id}')"><span style="display:inline-block;width:12px;height:12px;border-radius:3px;background:${cat.color};vertical-align:middle;margin-left:4px"></span> צבע</button>
+          <span class="fs11 dim" style="background:rgba(255,255,255,.04);padding:3px 8px;border-radius:6px">${fm(catBud(cat))}</span>
+          ${state.cats.length>1?`<button class="btn-s btn-r" onclick="rmCat('${cat.id}')">מחק</button>`:""}
+        </div>
+      </div>
+      <div class="col" style="gap:5px">
+        ${subs}
+        <button class="btn-s" style="align-self:flex-start;margin-top:3px" onclick="addSubPrompt('${cat.id}')">+ תת-קטגוריה</button>
+      </div>
+    </div>`;
+  }).join("");
+
+  return`
+    <div class="row between wrap" style="gap:8px">
+      <div><h2 class="fw7" style="font-size:17px">ניהול קטגוריות</h2><p class="fs12 dim mt4">לחצי על שם כדי לערוך</p></div>
+      <button class="btn" onclick="showNewCatForm()">+ חדשה</button>
+    </div>
+    <div id="newCatForm" style="display:none">
+      <div class="card" style="border-top:3px solid var(--pink)">
+        <div class="col" style="gap:10px">
+          <div class="grid" style="grid-template-columns:1fr 1fr;gap:8px">
+            <input id="ncName" placeholder="שם" class="inp">
+            <select id="ncType" class="inp"><option value="income">הכנסה</option><option value="expense" selected>הוצאה</option><option value="saving">חיסכון</option></select>
+          </div>
+          <div id="ncColors" class="row wrap" style="gap:4px">${COLORS.map(c=>`<div class="color-dot" style="background:${c}" onclick="pickNewCatColor('${c}',this)"></div>`).join("")}</div>
+          <div id="ncIcons" class="row wrap" style="gap:3px">${ICONS.map(ic=>`<span class="icon-pick" onclick="pickNewCatIcon(this)" data-ic="${ic}">${ic}</span>`).join("")}</div>
+          <div class="row" style="gap:8px"><button class="btn btn-g" onclick="doAddCat()">הוסף</button><button class="btn-s" onclick="document.getElementById('newCatForm').style.display='none'">ביטול</button></div>
+        </div>
+      </div>
+    </div>
+    ${catCards}`;
+}
+
+let _ncColor="#e67e22",_ncIcon="✨";
+function showNewCatForm(){document.getElementById("newCatForm").style.display="block";}
+function pickNewCatColor(c,el){_ncColor=c;el.parentElement.querySelectorAll(".color-dot").forEach(d=>d.classList.remove("on"));el.classList.add("on");}
+function pickNewCatIcon(el){_ncIcon=el.dataset.ic;el.parentElement.querySelectorAll(".icon-pick").forEach(d=>d.classList.remove("on"));el.classList.add("on");}
+function doAddCat(){
+  const name=document.getElementById("ncName").value;if(!name.trim())return;
+  const type=document.getElementById("ncType").value;
+  state.cats.push({id:uid(),name,color:_ncColor,icon:_ncIcon,type,subs:[]});render();
+}
+function editCatName(cid){
+  const el=document.getElementById("cn_"+cid);const old=el.textContent;
+  const inp=document.createElement("input");inp.className="inp inp-s";inp.style.cssText="width:160px;font-size:16px;font-weight:700";inp.value=old;
+  el.replaceWith(inp);inp.focus();
+  const done=()=>{const cat=gc(cid);if(cat&&inp.value.trim())cat.name=inp.value.trim();render();};
+  inp.onblur=done;inp.onkeydown=e=>{if(e.key==="Enter")done();if(e.key==="Escape")render();};
+}
+function chgCatType(cid,t){const cat=gc(cid);if(cat)cat.type=t;save();}
+function cycleColor(cid){const cat=gc(cid);if(!cat)return;const i=(COLORS.indexOf(cat.color)+1)%COLORS.length;cat.color=COLORS[i];render();}
+function cycleIcon(cid){const cat=gc(cid);if(!cat)return;const i=(ICONS.indexOf(cat.icon)+1)%ICONS.length;cat.icon=ICONS[i];render();}
+function rmCat(cid){state.cats=state.cats.filter(c=>c.id!==cid);state.txs=state.txs.filter(t=>t.c!==cid);render();}
+
+function editSubName(cid,sid){
+  const el=document.getElementById("sn_"+sid);const old=el.textContent;
+  const inp=document.createElement("input");inp.className="inp inp-s";inp.style.cssText="flex:1";inp.value=old;
+  el.replaceWith(inp);inp.focus();
+  const done=()=>{const cat=gc(cid);if(cat){const sub=cat.subs.find(s=>s.id===sid);if(sub&&inp.value.trim())sub.name=inp.value.trim();}render();};
+  inp.onblur=done;inp.onkeydown=e=>{if(e.key==="Enter")done();if(e.key==="Escape")render();};
+}
+function chgSubBud(cid,sid,v){const cat=gc(cid);if(cat){const sub=cat.subs.find(s=>s.id===sid);if(sub)sub.bud=parseFloat(v)||0;}save();}
+function rmSub(cid,sid){const cat=gc(cid);if(cat)cat.subs=cat.subs.filter(s=>s.id!==sid);state.txs=state.txs.filter(t=>t.s!==sid);render();}
+function addSubPrompt(cid){
+  const name=prompt("שם תת-קטגוריה:");if(!name||!name.trim())return;
+  const cat=gc(cid);if(cat)cat.subs.push({id:uid(),name:name.trim(),bud:0});render();
+}
+
+// ====== GOALS ======
+function renderGoals(){
+  const cards=state.goals.map(g=>{
+    const sv=state.txs.filter(t=>t.c===g.c&&t.s===g.s).reduce((a,t)=>a+t.a,0);
+    const p=pc(sv,g.target);const cat=gc(g.c);
+    return`<div class="card" style="border-top:3px solid ${cat?.color||"#888"};overflow:hidden;position:relative">
+      <div style="position:absolute;top:0;left:0;width:${Math.min(p,100)}%;height:100%;background:${(cat?.color||"#888")}08"></div>
+      <div style="position:relative">
+        <div class="row between"><div><h3 class="fw7" style="font-size:15px">${g.name}</h3><div class="fs10 dim">${cat?.name||""}</div></div><div class="fw9" style="font-size:24px;color:${cat?.color}">${p}%</div></div>
+        <div class="mt12">${pbar(sv,g.target,cat?.color)}</div>
+        <div class="row between mt8 fs11"><span>${fm(sv)} נחסך</span><span>${fm(g.target)} יעד</span></div>
+        <div class="fs10 dim2 mt4">חסר: ${fm(Math.max(0,g.target-sv))}</div>
+      </div>
+    </div>`;
+  }).join("");
+  return`<h2 class="fw7" style="font-size:17px">יעדים 2026</h2><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">${cards}</div>`;
+}
+
+// ====== CONNECT ======
+function renderConnect(){
+  const banks=[
+    {n:"Caspion",d:"קוד פתוח — כל הבנקים והאשראי",ic:"🔓",f:["לאומי, דיסקונט, הפועלים","ויזה כאל, מקס, ישראכרט","ייצוא CSV + Google Sheets","חינם לגמרי"]},
+    {n:"Israeli Bank Scrapers",d:"ספריית NodeJS לגרידה",ic:"⚡",f:["כל הבנקים","כל חברות האשראי","API פתוח","אוטומציה"]},
+    {n:"Finapp / Moneyman",d:"אפליקציות ניהול פיננסי",ic:"📱",f:["חיבור אוטומטי","סיווג חכם","מובייל","ייצוא CSV"]},
+    {n:"Google Sheets Sync",d:"סנכרון עם הגיליון הקיים",ic:"📊",f:["סנכרון דו-כיווני","גיליון קיים","זמן אמת","חינם"]},
+  ];
+  const bankCards=banks.map(b=>`<div class="card pointer" onclick="this.querySelector('.det').style.display=this.querySelector('.det').style.display==='none'?'block':'none'">
+    <div class="row" style="gap:8px;margin-bottom:6px"><span style="font-size:26px">${b.ic}</span><div><h4 class="fw7 fs13">${b.n}</h4><p class="fs11 dim">${b.d}</p></div></div>
+    <div class="row wrap" style="gap:4px">${b.f.map(f=>`<span class="badge" style="background:rgba(255,255,255,.05);color:#aaa">✓ ${f}</span>`).join("")}</div>
+    <div class="det" style="display:none;margin-top:10px;padding-top:10px;border-top:1px solid rgba(255,255,255,.08)">
+      <p class="fs12 dim" style="line-height:1.7">${b.d}</p>
+    </div>
+  </div>`).join("");
+
+  const steps=[
+    {s:"1",t:"התקנת Caspion",d:"מורידים מ-GitHub ומתקינים (5 דק׳)",co:"#e91e63"},
+    {s:"2",t:"הגדרת חשבונות",d:"מוסיפים פרטי גישה לבנק/אשראי",co:"#f39c12"},
+    {s:"3",t:"משיכת עסקאות",d:"לוחצים ״הרץ״ — הכל יורד",co:"#3498db"},
+    {s:"4",t:"ייצוא CSV",d:"מקבלים קובץ מסודר",co:"#2ecc71"},
+    {s:"5",t:"ייבוא לאפליקציה",d:"חלוקה אוטומטית לקטגוריות",co:"#1abc9c"},
+  ].map(st=>`<div class="row" style="gap:10px;margin-bottom:10px">
+    <div style="width:30px;height:30px;border-radius:8px;background:${st.co};display:flex;align-items:center;justify-content:center;font-weight:900;font-size:14px;flex-shrink:0">${st.s}</div>
+    <div><div class="fs13 fw7">${st.t}</div><div class="fs11 dim mt4">${st.d}</div></div>
+  </div>`).join("");
+
+  const rules=[
+    {k:"סופר, חלב, ירקות",c:"צרכים → מזון",co:"#e74c3c"},
+    {k:"דלק, סונול, פז",c:"צרכים → דלק",co:"#e74c3c"},
+    {k:"אוצו, כושר",c:"צרכים → כושר",co:"#e74c3c"},
+    {k:"אליאקספרס, ברשקה",c:"רצונות → קניות",co:"#f39c12"},
+    {k:"מעשר, צדקה",c:"מעשר",co:"#8e44ad"},
+    {k:"IBI, מגדל",c:"השקעות",co:"#1abc9c"},
+  ].map(r=>`<div style="background:rgba(255,255,255,.04);border-radius:8px;padding:6px 8px;border-right:3px solid ${r.co}">
+    <div class="fs10 fw7" style="color:${r.co}">${r.c}</div><div class="fs10 dim2 mt4">${r.k}</div>
+  </div>`).join("");
+
+  return`
+    <div><h2 class="fw7" style="font-size:17px">חיבור לבנקים</h2><p class="fs12 dim mt4">קבלי עסקאות ישירות — בלי להזין ידנית</p></div>
+    <div class="card" style="background:linear-gradient(135deg,rgba(233,30,99,.08),rgba(46,204,113,.04));border-top:3px solid var(--pink)">
+      <h3 class="fw7 fs13 mb8">⭐ מומלץ: Caspion (חינם)</h3>
+      <p class="fs12 dim" style="line-height:1.7">כלי קוד פתוח ישראלי — מתחבר לכל הבנקים וחברות האשראי, מוריד עסקאות ומייצא CSV.</p>
+      <div class="row wrap mt8" style="gap:5px">${["לאומי","דיסקונט","הפועלים","מזרחי","ויזה כאל","מקס","ישראכרט"].map(b=>`<span class="badge" style="background:rgba(46,204,113,.1);color:var(--green)">✓ ${b}</span>`).join("")}</div>
+    </div>
+    <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(250px,1fr))">${bankCards}</div>
+    <div class="card"><h3 class="fw7 fs13 mb12">צעד אחר צעד</h3>${steps}</div>
+    <div class="card" style="background:rgba(30,144,255,.04);border-top:3px solid #1e90ff">
+      <h3 class="fw7 fs13 mb8">חלוקה אוטומטית</h3>
+      <p class="fs12 dim mb12">זיהוי קטגוריות לפי מילות מפתח:</p>
+      <div class="grid g3">${rules}</div>
+    </div>
+    <div class="card tac" style="padding:24px;background:linear-gradient(135deg,rgba(233,30,99,.05),rgba(156,39,176,.03))">
+      <div style="font-size:28px;margin-bottom:6px">📱</div>
+      <div class="fw7 fs13">להוספה למסך הבית</div>
+      <div class="fs11 dim mt4">פתחי קובץ זה בדפדפן בטלפון → תפריט שיתוף → ״הוסף למסך הבית״</div>
+      <div class="fs11 dim mt4">האפליקציה תפתח במסך מלא כמו אפליקציה רגילה!</div>
+    </div>`;
+}
+
+// ====== INIT ======
+load();
+render();
+</script>
+</body>
+</html>
